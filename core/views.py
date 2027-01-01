@@ -15,5 +15,5 @@ def pine_portfolio(request):
         'pinytree/pine_portfolio.html'
     )
 
-def site_logs(request):
-    return render(request, 'common/site_logs.html')
+def site_about(request):
+    return render(request, 'common/site_about.html')

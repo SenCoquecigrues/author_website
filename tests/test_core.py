@@ -38,6 +38,6 @@ class CoreTestCase(TestCase):
         self.assertEqual(response.status_code, 200)
 
     def test_log_view(self):
-        response = self.client.get(reverse("site_logs"))
-        self.assertContains(response, 'Mises à jour')
+        response = self.client.get(reverse("site_about"))
+        self.assertContains(response, 'À propos')
         self.assertEqual(response.status_code, 200)

@@ -58,11 +58,21 @@ main {
 }
 
 /* LOG PAGE */
-#logs-page-body {
+.about-site-page-body {
     h2 {
+        text-align: center;
+    }
+
+    h3 {
         text-align: justify;
     }
+
     li {
         text-align: justify;
     }
+}
+
+.about-site-page-hr {
+    margin: 3em 4vw 3em 4vw;
+    color: var(--rose-red);
 }
