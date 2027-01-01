@@ -56,3 +56,13 @@ main {
         }
     }
 }
+
+/* LOG PAGE */
+#logs-page-body {
+    h2 {
+        text-align: justify;
+    }
+    li {
+        text-align: justify;
+    }
+}

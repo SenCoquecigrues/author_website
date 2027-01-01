@@ -36,3 +36,8 @@ class CoreTestCase(TestCase):
         response = self.client.get(reverse("gadgets:index"))
         self.assertContains(response, 'Coquecigrues : trucs, gadgets et machins')
         self.assertEqual(response.status_code, 200)
+
+    def test_log_view(self):
+        response = self.client.get(reverse("site_logs"))
+        self.assertContains(response, 'Mises à jour')
+        self.assertEqual(response.status_code, 200)

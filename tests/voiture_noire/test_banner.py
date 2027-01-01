@@ -20,6 +20,7 @@ class BannerTestCase(TestCase):
         response = self.client.get(reverse('voiture_noire:index'), follow=True)
 
         self.assertContains(response, 'Se connecter</a></li>')
+        self.assertContains(response, 'MàJs</a></li>')
         self.assertNotContains(response, 'Bibliothèque</a></li>')
         self.assertNotContains(response, 'Thèmes</a></li>')
         self.assertNotContains(response, 'Membres</a></li>')
