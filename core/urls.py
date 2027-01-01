@@ -31,6 +31,7 @@ urlpatterns = [
         name="index",
     ),
     path('gadgets/', include('gadgets.urls', namespace='gadgets')),
+    path('logs', views.site_logs, name='site_logs'),
     path('voiture_noire/', include('voiture_noire.urls', namespace='voiture_noire')),
     path("pinytree", views.pine_portfolio),
 ]
