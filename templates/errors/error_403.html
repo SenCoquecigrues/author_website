@@ -1,0 +1,15 @@
+{% extends './base.html' %}
+
+{% block title %}
+    VERBOTTEN!
+{% endblock %}
+
+{% block content %}
+    <h1>Accès interdit</h1>
+    <p>Vous n'avez pas accès à cette page.</p>
+    <p>Je vous suggère de 
+        <a href="{% url 'voiture_noire:index' %}">
+            compulser des pages auxquelles vous avez le droit d'accéder
+        </a>, jeune délinquante.
+    </p>
+{% endblock %}

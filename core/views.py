@@ -1,5 +1,8 @@
 from django.shortcuts import render
 
+def error_403(request, exception):
+    return render(request, 'errors/error_403.html')
+
 def error_404(request, exception):
     return render(request, 'errors/error_404.html')
 
